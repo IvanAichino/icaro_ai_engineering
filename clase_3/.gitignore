@@ -1,0 +1,6 @@
+.env
+venv/* 
+.venv
+
+# Solucion del desafio (no se sube)
+*_solucion.ipynb
