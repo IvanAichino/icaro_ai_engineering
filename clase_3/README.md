@@ -12,6 +12,22 @@ Notebooks de la clase:
 - Una terminal bash (Git Bash en Windows, Terminal en Linux/macOS)
 - Una API key de OpenAI (y opcionalmente Anthropic / LangSmith)
 
+## Dónde conseguir las API keys
+
+| Proveedor | ¿Obligatoria? | Dónde se crea |
+|---|---|---|
+| OpenAI | Sí | <https://platform.openai.com/api-keys> |
+| Anthropic | No | <https://platform.claude.com/settings/keys> |
+
+1. Creá una cuenta (o iniciá sesión) en la página del proveedor.
+2. Entrá al link de la tabla y hacé clic en *Create new secret key* (OpenAI) o *Create Key* (Anthropic).
+3. Copiá la clave en el momento: después no se vuelve a mostrar completa.
+4. Pegala en tu archivo `.env` (paso 6).
+
+> El uso de la API se cobra aparte de las suscripciones a ChatGPT o Claude. Si la clave responde con un error de cuota o saldo, cargá crédito en la sección *Billing* de la plataforma.
+>
+> La clave es personal: no la compartas, no la pegues en un notebook y no la subas a git.
+
 ## Paso a paso
 
 ### 1. Clonar el repositorio
@@ -22,6 +38,32 @@ cd icaro_ai_engineering/clase_3
 ```
 
 ### 2. Crear el entorno virtual
+
+Podés usar `pip` (pasos 2 a 4) o, si lo tenés disponible, [`uv`](https://docs.astral.sh/uv/), que es bastante más rápido.
+
+#### Opción A: con `uv`
+
+Instalación de `uv` (solo la primera vez):
+
+```bash
+# Windows (Git Bash)
+powershell -ExecutionPolicy ByPass -c "irm https://astral.sh/uv/install.ps1 | iex"
+
+# Linux / macOS
+curl -LsSf https://astral.sh/uv/install.sh | sh
+```
+
+Cerrá y volvé a abrir la terminal, y dentro de `clase_3`:
+
+```bash
+uv venv --python 3.12
+source .venv/Scripts/activate      # Linux / macOS: source .venv/bin/activate
+uv pip install -r requirements.txt
+```
+
+Listo: seguí directamente en el paso 5.
+
+#### Opción B: con `pip`
 
 ```bash
 python -m venv .venv
@@ -81,7 +123,7 @@ Reemplazá `sk-...` por tu clave real. Las otras son opcionales.
 **Jupyter en el navegador:**
 
 ```bash
-pip install notebook
+pip install notebook      # con uv: uv pip install notebook
 jupyter notebook
 ```
 
