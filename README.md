@@ -10,6 +10,7 @@ Repositorio oficial del **curso de AI Engineering de ICARO**. Acá se publica el
 | 3 | LangChain / LangGraph | [`clase_3/`](clase_3/) | [README](clase_3/README.md) |
 | 4 | RAG: fundamentos | [`clase_4/`](clase_4/) | — |
 | 5 | RAG avanzado | [`clase_5/`](clase_5/) | [README](clase_5/README.md) |
+| 6 | Agentes ReAct, tools y LangGraph | [`clase_6/`](clase_6/) | [README](clase_6/README.md) |
 
 > Cada clase nueva se agrega como una carpeta propia (`clase_N/`) con su propio README.
 
