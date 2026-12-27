@@ -1,2 +1,6 @@
 notas_icaro/
-.env
+*.env
+__pycache__/
+bot001-project/storage/
+*.db
+*.pdf
