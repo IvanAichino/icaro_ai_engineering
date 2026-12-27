@@ -1,0 +1,13 @@
+langchain>=1.3.14
+langchain-core>=1.0
+langchain-openai>=1.0
+langgraph>=1.0
+langchain-tavily
+langchain-experimental
+langchain-sandbox==0.0.3
+numexpr
+grandalf
+pydantic>=2
+python-dotenv
+requests
+ipykernel
