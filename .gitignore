@@ -4,3 +4,5 @@ __pycache__/
 bot001-project/storage/
 *.db
 *.pdf
+
+.claude/settings.local.json
